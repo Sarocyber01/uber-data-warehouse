@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+
+logs/
+airflow.db
+
+.env
+
+.DS_Store
+
+data/processed/
+
+spark-warehouse/
+
+.idea/
+.vscode/

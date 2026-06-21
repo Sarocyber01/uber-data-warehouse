@@ -1,0 +1,5 @@
+payment_id,trip_id,payment_mode
+5001,1001,UPI
+5002,1002,CARD
+5003,1003,CASH
+5004,1004,UPI
